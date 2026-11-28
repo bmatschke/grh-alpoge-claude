@@ -195,5 +195,27 @@ The strict groups are finite. On the original cohomological window the complete 
 | [RLC3](../../../../manuscript/notes/galois/RESONANT_LOW_CONDUCTOR_CHARACTERS.md#claim:RLC3) | All varying resonant contributions for a general character fit one original window at the full cutoff |
 | [NTP3](../../../../manuscript/notes/galois/NONRESONANT_TRACE_PRODUCT.md#claim:NTP3) | A nonzero integral product bounds valuations across a full orbit before the coefficient prime is chosen |
 | [NTP4](../../../../manuscript/notes/galois/NONRESONANT_TRACE_PRODUCT.md#claim:NTP4) | Primitive character powers and two fixed test primes turn one-character bounds into the nonresonant sum |
+| [GLE1](../../../../manuscript/notes/galois/GAUSSIAN_LINKED_ENDPOINTS.md#claim:GLE1) | One abelian Gaussian tower and one mark for all points of a ramified exceptional character |
+| [GBO1](../../../../manuscript/notes/galois/GAUSSIAN_BLOCK_ORBITS.md#claim:GBO1) | The marking and polarized transpose leave only an irreducible Gaussian point or an outer block in both directions |
+| [GTL1](../../../../manuscript/notes/galois/GAUSSIAN_TANGENT_AND_LEVEL.md#claim:GTL1) | Strong irreducibility of the Gaussian Type I point gives cyclotomic irreducibility and vanishing of its full polarized adjoint Selmer group on the common attachment |
+| [GIM1](../../../../manuscript/notes/galois/GAUSSIAN_INTERSECTION_MULTIPLICITY.md#claim:GIM1) | The leading three-graded lattice includes the variables of both weights of absolute value two |
+| [GIC1](../../../../manuscript/notes/galois/GAUSSIAN_INTEGRAL_COUNT.md#claim:GIC1) | The extra Gaussian ramified places admit graded lifts through their exact diagonal inertia equations |
+| [GLE2](../../../../manuscript/notes/galois/GAUSSIAN_LINKED_ENDPOINTS.md#claim:GLE2) | Equal-characteristic and characteristic-zero Gaussian point transfer on the same normalized quotient |
+| [GLE3](../../../../manuscript/notes/galois/GAUSSIAN_LINKED_ENDPOINTS.md#claim:GLE3) | Both ordinary seeds and the distinguished local intertwiner test at the Gaussian mark |
+| [GBO2](../../../../manuscript/notes/galois/GAUSSIAN_BLOCK_ORBITS.md#claim:GBO2) | A least-valuation outer entry gives a nonzero forbidden weight minus two class for the full inertia frame |
+| [GBO3](../../../../manuscript/notes/galois/GAUSSIAN_BLOCK_ORBITS.md#claim:GBO3) | One normalized torus orbit accounts for each Gaussian isomorphism class and each inner tangent |
+| [GIM2](../../../../manuscript/notes/galois/GAUSSIAN_INTERSECTION_MULTIPLICITY.md#claim:GIM2) | Cancellation of the even-weight Hilbert factors gives the Gaussian lower intersection number |
+| [GIC2](../../../../manuscript/notes/galois/GAUSSIAN_INTEGRAL_COUNT.md#claim:GIC2) | The global and local obstructions give the five integral Gaussian relation counts |
+| [GLE4](../../../../manuscript/notes/galois/GAUSSIAN_LINKED_ENDPOINTS.md#claim:GLE4) | The exact rank-two and rank-three arithmetic support inputs for the Gaussian linked frame |
+| [GTL2](../../../../manuscript/notes/galois/GAUSSIAN_TANGENT_AND_LEVEL.md#claim:GTL2) | The fixed local Gaussian equations put every Type I tangent in the finite polarized adjoint Selmer group even at wild finite inertia, leaving just the marked torus direction |
+| [GIM3](../../../../manuscript/notes/galois/GAUSSIAN_INTERSECTION_MULTIPLICITY.md#claim:GIM3) | The full Gaussian equation list gives the factor two in the orbit bound for the saturated negative cotangent length |
+| [GIC3](../../../../manuscript/notes/galois/GAUSSIAN_INTEGRAL_COUNT.md#claim:GIC3) | Strict classes at every finite modulus are bounded by the saturated integral conormal module |
+| [GIC4](../../../../manuscript/notes/galois/GAUSSIAN_INTEGRAL_COUNT.md#claim:GIC4) | Negative-twist vanishing and the Gaussian class group verify the rational cotangent spans |
+| [GLE5](../../../../manuscript/notes/galois/GAUSSIAN_LINKED_ENDPOINTS.md#claim:GLE5) | Unlinking at every Gaussian prolongation and descent of the common-mark cuspidal witness |
+| [GTL3](../../../../manuscript/notes/galois/GAUSSIAN_TANGENT_AND_LEVEL.md#claim:GTL3) | Each Gaussian Type I representation has the original host level and its twist-one trace valuations at the fixed exceptional primes satisfy one polynomial bound |
+| [GIC5](../../../../manuscript/notes/galois/GAUSSIAN_INTEGRAL_COUNT.md#claim:GIC5) | The marked Gaussian endpoints give the full high-dyadic Case V strict-length bound at twist one |
+| [GWW1](../../../../manuscript/notes/galois/GAUSSIAN_TWIST_ONE_WINDOW.md#claim:GWW1) | The Gaussian bound transfers integrally to the full twist-one relative quotient on the original host |
+| [GWW2](../../../../manuscript/notes/galois/GAUSSIAN_TWIST_ONE_WINDOW.md#claim:GWW2) | The common Gaussian endpoints complete the same-window Selmer estimate with the stated conductor-one and nonresonant inputs |
+| [GWW3](../../../../manuscript/notes/galois/GAUSSIAN_TWIST_ONE_WINDOW.md#claim:GWW3) | Roadmap B6.51a with its named inputs supplies both Gaussian endpoints at the same mark on the linked host |
 
 The manifest binds the claim paragraphs and their formal source ranges to this revision. The closure file lists the inputs used in passing to the downstream conclusion. [Claim manifest](claims.json) · [Provenance](provenance.json) · [Source locators](source_locators.txt) · [Published inputs](published_inputs.json) · [Closure and retained hypotheses](closure.json) · [Source review](source_review.md)

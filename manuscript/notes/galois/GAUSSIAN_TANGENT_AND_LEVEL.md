@@ -1,0 +1,86 @@
+# Rigidity and level at the irreducible Gaussian points
+
+Let $K=\mathbf Q(i)$, with quadratic character $\eta_4$, and let $\ell$ be an odd coefficient prime. Write $\theta$ for the finite host character of conductor dividing $N$, $\Psi=\epsilon_\ell^e\theta$, and $r$ for the three-dimensional matrix representation of $G_K$ at a Type I point of the original marked frame. Its residual characters are $\bar\Psi,1,\bar\Psi^{-1}$. We work on the large-dyadic host of XPM3, including $e=1$ and $\ell\mid\operatorname{ord}(\theta)$. Use the actual common mark and cuspidal attachment for $r'=r\epsilon_\ell^{-1}$ at that point as in GMP4. The following deductions use that attachment and the equations of this frame. [Common-mark endpoint](GAUSSIAN_MARKED_FINITE_POINTS.md#claim:GMP4) · [Original host-local conditions][hostroad]
+
+## Cyclotomic irreducibility and the polarized adjoint
+
+<!--
+% BEGIN GTL1
+-->
+
+<span id="claim:GTL1"></span>For every finite extension $L$ of $K$, $r$ is absolutely irreducible on $G_{L(\mu_{\ell^\infty})}$. Indeed GMP4 proves irreducibility on every open subgroup of $G_K$. Its proof uses an ordinary inertia element with three distinct eigenvalues in any such normal core and the local separating mark $x$ with $\bar\Psi(x)^2\ne1$. If three lines were permuted, the ordinary flag would force $x$ to fix the lines, while $g$ acting by a three-cycle would give $\operatorname{tr}r(gx^j)=0$ for $j=0,1,2$. The residual Vandermonde determinant on $\bar\Psi(x),1,\bar\Psi(x)^{-1}$ is a unit, also at $\ell=3$. This argument permits wild finite inertia at $\ell$, since a power of the inertia element kills the finite character without killing its cyclotomic power. [Open-subgroup proof](GAUSSIAN_MARKED_FINITE_POINTS.md#claim:GMP4) · [Formal irreducibility test][openirr]
+
+To pass to the infinite kernel, work over $\overline{\mathbf Q}_\ell$ and let $H$ be the identity component of the Zariski closure of $r(G_L)$. Its inverse image in $G_L$ is open: it is closed of finite index in a profinite group. Hence $H$ acts irreducibly by the open-subgroup result. Its connected unipotent radical has a nonzero fixed vector by triangularization. Normality makes the fixed subspace $H$-stable, so this radical acts trivially, and $H$ is reductive in its given faithful representation. The center acts by scalars. As a connected reductive group is the product of its connected center and its derived group, $H^{\rm der}$ acts irreducibly. The commutators of the dense image in $H$ have Zariski closure, as a generated subgroup, containing $H^{\rm der}$: the commutator map sends the product of two dense subsets into a set dense in its image. These group commutators lie in $G_{L(\mu_{\ell^\infty})}$ before applying $r$, because the cyclotomic character is abelian. This gives the assertion, also for $r'$ since their invariant spaces coincide. [Brox, Type I irreducibility and connected monodromy][brox]
+
+Let $V$ be the full polarized adjoint on $M_3(\overline{\mathbf Q}_\ell)$. Over $K$ it acts by conjugation. At the normalized complex conjugation $c$ it acts by $X\mapsto-JX^tJ^{-1}$, where $J$ is the antidiagonal polarization. In particular its scalar line carries the negative sign. Suppose $r'$ has the regular algebraic conjugate-self-dual cuspidal attachment over $K$ from GMP4. Equality of characteristic polynomials at good Frobenii, Chebotarev and irreducibility identify $r'$ with the attached Galois representation. The scalar Tate twist cancels on the adjoint, and the two polarizing intertwiners differ only by a scalar by Schur's lemma. Hence the adjoint above is the one in Thorne's Theorem 6.1. That theorem and the cyclotomic irreducibility give $H^1_f(\mathbf Q,V)=0$. For this vanishing alone an attachment on a linked CM field $L/L^+$ suffices provided its polarized adjoint is $V|_{G_{L^+}}$. Apply the theorem there and restrict finite classes from $\mathbf Q$; the composite with corestriction multiplies by $[L^+:\mathbf Q]$, invertible over the coefficient field. The trace count in GTL3 uses the attachment on the fixed Gaussian field. [Thorne, Theorem 6.1][thorne] · [Comparison of the full extended adjoint][adroad] · [Brox, hypotheses on the linked field][broxatt]
+
+<!--
+% END GTL1
+-->
+
+## Why a framed tangent has finite local class
+
+<!--
+% BEGIN GTL2
+-->
+
+<span id="claim:GTL2"></span>Every infinitesimal tangent to the marked equations at such a point is an infinitesimal conjugation. Work after the scalar change of GMP3 in a finite coefficient field $E$. For a graded-algebra tangent, include the values of its finitely many coordinate derivatives and of generators of the finite $O$-module $R_0$ in $E$. Replace the dual-number parameter by a sufficiently divisible multiple so these derivatives are integral. The scaled coordinates reduce to elements of positive valuation. Series and their first derivatives then converge: a monomial of degree $k$ contributes products of at least $k-1$ such coordinates to its derivative. Evaluation on the finite weight-zero ring is continuous by $O$-linearity in its finite module generators; grouping each weight by its finitely many minimal monomials as in GMP3 recovers the given derivation. Thus the tangent gives a continuous lift over $E[t]/(t^2)$ and a cocycle $z$ for $V$. One can undo the nonzero rescaling over $E$. [Realizing the graded point](GAUSSIAN_MARKED_FINITE_POINTS.md#claim:GMP3) · [Original passage from tangents to cocycles][orbit]
+
+At a finite prime $v\ne\ell$ outside the additional set $S_b$ of XPM3 the lifted inertia on the sign kernel factors through a finite group by the frame, and is trivial outside the level. For $v\in S_b$ the equations at the three distinct marked projectors diagonalize the lifted action on the local sign kernel, and its inertia characters are exactly $\theta,1,\theta^{-1}$. Hence this inertia also factors through a finite group, including its possibly nontrivial $\ell$-primary image. In characteristic zero the cocycle is a coboundary on that inertia by averaging. Restriction from the whole inertia group to its intersection with the sign kernel is injective in degree one, by restriction and corestriction of index at most two. This proves the unramified local condition on the full polarized module. [Original away-from-$\ell$ tangent calculation][away]
+
+At $\ell$ choose an arithmetic Frobenius lift $\tau$ with **full** cyclotomic value one, using the surjection of rational inertia onto $\mathbf Z_\ell^\times$. Set $x=\tau^2$. Then $x\in G_K$ and the dyadic estimate of XPM3 gives $\bar\Psi(x)^2\ne1$ for this choice too: in evaluating the fourth powers the bounded odd-place factors disappear after raising to $o$, while $\theta_2(\ell)^{4o}\ne1$. Let $\theta_{\rm ur}$ be the finite unramified rational local character taking the value $\theta(\tau)$ at $\tau$. At a place $w$ of $K$ above $\ell$ take the open normal subgroup
+$$
+ U=D_w\cap\ker(\theta/\theta_{\rm ur}).
+$$
+It contains $x$, and on its inertia all the finite parts of the graded characters are trivial. This construction preserves the marking when the finite character at $\ell$ is ramified or has $\ell$-power order. The index for passage from $D_\ell$ to $U$ is finite, and averaging on characteristic-zero modules is valid at every such index. [Original choice of the squared mark][hostroad] · [Original coefficient-place proof][above]
+
+The lift has a free ordinary flag on $D_w$ with rank-one dual-number quotients, by the three local projectors. Its residual labels at $x$ are $\bar\Psi(x),1,\bar\Psi(x)^{-1}$. The ordered weights of the unshifted representation on $U$ are $(e,0,-e)$. Any two graded characters $\lambda_i,\lambda_j$ of the underlying point have $\lambda_i/\lambda_j\ne\epsilon_\ell$ on $U$ for distinct $i,j$, since their reductions at $x$ differ while $\epsilon_\ell(x)=1$. This checks the consecutive weights at $e=1$. Each lifted quotient considered as an $E$-representation is crystalline on $U$: removing its fixed cyclotomic power makes the entire two-dimensional quotient unramified there, including its infinitesimal diagonal.
+
+Induct up this filtration. Write $P$ for the preceding portion, $W$ for the next dual-number line viewed over $E$, $D=\operatorname{Hom}_E(W,P)$, and $k$ for the local field of $U$. If $P$ is crystalline, so is $D$. Its graded constituents have positive cyclotomic weights, hence $\operatorname{Fil}^0D_{\rm dR}(D)=0$. The graded constituents of $D^\vee(1)$ have no trivial character by the test at $x$, so $H^0(k,D^\vee(1))=0$. Local Tate duality, the Euler characteristic and the Bloch–Kato dimension formula therefore give
+$$
+ \dim H^1_f(k,D)=\dim H^0(k,D)+[k:\mathbf Q_\ell]\dim D
+                 =\dim H^1(k,D).
+$$
+The extension in the flag is crystalline. This proves crystallinity of the entire lift and of its underlying point on $U$. The resulting self-extension of $r$ splits after tensoring with $B_{\rm cris}$, by exactness of crystalline periods and their comparison isomorphism. Thus the restriction of the adjoint cocycle to $U$ is $B_{\rm cris}$-trivial. Restriction in degree one for $B_{\rm cris}\otimes V$ is injective at finite index, so the finite condition holds on $D_\ell$. GTL1 makes $z$ a global coboundary. [Bloch–Kato, Corollary 3.8.4][bk] · [Original rigid point][rigid]
+
+Apply GBO3 to this inner tangent on the sign kernel. The marking and polarization leave precisely the tangent of the diagonal torus at a two-sided point, and different torus orbits there give nonisomorphic matrix representations over $K$. [Marked torus and orbit separation](GAUSSIAN_BLOCK_ORBITS.md#claim:GBO3)
+
+<!--
+% END GTL2
+-->
+
+## The counting level and a common split test prime
+
+<!--
+% BEGIN GTL3
+-->
+
+<span id="claim:GTL3"></span>The Type I points of GTL1 satisfy the Type I admission conditions of NTP1 on $K=\mathbf Q(i)$ at the original modulus $N$. Let $p\ne\ell$ be a rational prime, and consider inertia at a place of $K$ above it. At $p\in S_b$ the frame directly prescribes the three finite characters $(\theta,1,\theta^{-1})$. At the other level primes the action factors through the prime-to-$\ell$ quotient of sign-kernel inertia by $\ker\bar\Psi$. The diagonal model with characters $(\theta,1,\theta^{-1})$ on this inertia factors through the same quotient: its $\ell$-primary inertia part is trivial at these primes by definition of $S_b$. In an integral frame both actions have the same reduction. Averaging the intertwiner $\operatorname{id}$ between the two integral lattices over this finite quotient gives an intertwiner reducing to the identity, hence an isomorphism. Unramifiedness holds elsewhere. This proves the full characteristic-zero prescribed type, also at $2$, after restriction to the Gaussian field. The twist by $\epsilon_\ell^{-1}$ is unramified away from $\ell$. [Formal calculation of Galois level][level] · [Admission to the rank-three trace family][admit]
+
+At $w\mid\ell$, the twisted flag has weights $(e-1,-1,-e-1)$ and finite inertia characters $(\theta,1,\theta^{-1})$. Their conductors divide the original $N$, including its original $\ell$-part. The mark in GTL2 belongs to $D_w$ whether $\ell$ is split or inert in $K$. It proves that none of the ratios of different characters equals $\epsilon_\ell$. Using the polarized attachment and local semisimplified compatibility at $\ell$, the parameter has the Weil characters of the graded pieces. A Weil norm link would force weights differing by one in the corresponding order, because the normalized $\ell$-adic valuation of the cyclotomic Weil character on a uniformizer has absolute value the residue degree and the finite-times-unramified factors have valuation zero. Removing that cyclotomic power leaves a character of finite inertia equal to one on the Weil group, hence also on the decomposition group by density. This contradicts the mark. The same argument works with the reciprocal norm by interchanging the characters. Thus the monodromy of the automorphic parameter is zero. At $p\ne\ell$ this follows from finite inertia and local compatibility. There the inertia characters arise by restriction of rational characters; Frobenius preserves each isotypic space, so the Frobenius semisimplification splits into Weil characters. The local genericity and the principal-series argument of NTP1 now give vectors of principal congruence level $N$. At any $w$ above a prime dividing $N$, norms of $1+N\mathcal O_{K_w}$ are contained in $1+N\mathbf Z_p$, and at $w\nmid N$ these finite characters are unramified. The auxiliary primes of the potential automorphy tower do not enter this modulus. [Local-global compatibility at the coefficient prime][lg] · [Hecke levels and dimension bound](NONRESONANT_TRACE_PRODUCT.md#claim:NTP1)
+
+In particular take $e=1$ and a fixed finite exceptional set $P$. Choose once a prime $p\ge7$ splitting in $K$ and in the four fixed quadratics of NTP1 and avoiding $2f$ and $P$, by Chebotarev. The moving host primes eventually exceed $p$, so $p\nmid N$. In the Type I family alone the cohomology count of NTP1 gives at most $C_KN^{18}$ labels, including all coefficient conjugates. At inverse Frobenius of a chosen Gaussian place above $p$, let $t_s$ be the trace of the unshifted $r$. NTP2 gives $pt_s$ integral and $|t_s|\le\sqrt p+2$ for all conjugates. For a character $\theta$ let $z$ range over all conjugates of $\theta(p)^{-1}$. The distinguished trace for its corresponding conjugate character is $p^{-1}z+1+pz^{-1}$. All factors
+$$
+              p t_s-z-p-p^2z^{-1}
+$$
+are algebraic integers of absolute value strictly between zero and $2p^2$, since $p^2>p(\sqrt p+3)+1$. Their product is a nonzero rational integer by Galois invariance. There are at most $N$ choices of $z$. Distinct Type I orbits give distinct representations by GTL2, hence distinct labels in any one list at $\ell$. Since $p$ is an $\ell$-adic unit for every $\ell\in P$, their trace differences are nonzero and the sum of their normalized $\ell$-adic valuations times $\log\ell$ is at most $C_{\chi,P} N^{19}$. One may use this single element of the sign kernel in the Gaussian trace inequality. Its integral argument requires a trace nonzero off the distinguished point on every two-sided orbit; that condition follows here when those orbits are Type I. The integral Selmer-to-orbit inequality and exclusion of the other support patterns are separate hypotheses of this last application. [Original Gaussian trace test][gausstrace] · [Integral trace bounds](NONRESONANT_TRACE_PRODUCT.md#claim:NTP2)
+
+<!--
+% END GTL3
+-->
+
+[openirr]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/IrrOpen.lean#L340-L382
+[rigid]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/EHostRigidU.lean#L292-L388
+[away]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/EHostRigidU.lean#L79-L106
+[above]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/EHostRigidU.lean#L125-L185
+[orbit]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/ContinuousCompOfFilteredContinuity.lean#L262-L399
+[level]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeDeformations/LevelAway.lean#L176-L233
+[admit]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/EHostNumberU.lean#L177-L204
+[gausstrace]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/EHostNumberU.lean#L212-L291
+[hostroad]: https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/docs/src/book/main.tex#L38620-L38648
+[adroad]: https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/docs/src/book/main.tex#L40850-L40868
+[brox]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/selmer-support-continuation-type-one-rigidity.tex#L23-L90
+[broxatt]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/selmer-support-continuation-type-one-rigidity.tex#L92-L182
+[thorne]: https://arxiv.org/pdf/2207.04925#page=25
+[bk]: https://math.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf
+[lg]: https://virtualmath1.stanford.edu/~rltaylor/lg2.pdf#page=2
