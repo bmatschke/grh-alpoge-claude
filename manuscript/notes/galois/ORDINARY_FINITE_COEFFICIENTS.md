@@ -1,0 +1,100 @@
+# Recovering finiteness from characteristic-$\ell$ curves
+
+The coefficient ring for the rank-four length estimate is the part of the marked deformation algebra fixed by the two diagonal scalings. It includes traces and products of entries around closed paths. To prove it finite over the coefficient DVR $O$, the original proof studies representations over complete DVRs of **equal** characteristic $\ell$. At the end of the ordinary tower argument the following piece of arithmetic information suffices. For every such representation with full matrix span, or for the nonsplit companion of a full block, its characteristic polynomials on an open Galois subgroup have constant roots algebraic over $\mathbf F_\ell$. We explain how this assertion for those two kinds of point gives finiteness for the entire invariant algebra, including its nilpotents.
+
+## What a curve detects
+
+<!--
+% BEGIN OFC1
+-->
+
+<span id="claim:OFC1"></span>Let $O$ be a complete DVR with uniformizer $\pi$ and finite residue field. Let $R$ be a complete local quotient of $O[[z_1,\ldots,z_s]]$ by a closed homogeneous ideal for weights in $\mathbf Z^2$, with all $z_i$ in the maximal ideal. Write $B$ for the image of all weight-zero power series. Then $B$ is finite over $O$ if and only if every local map of $O$-algebras $R\to k'[[t]]$, with $\pi\mapsto0$ and $k'$ finite, kills every nonconstant monomial of weight zero. [Source valuation test][fin] · [Comparison with B6.49a][roadfin]
+
+The exponent vectors of nonconstant weight-zero monomials have finitely many coordinatewise minimal elements by Dickson's lemma. Subtracting one of these preserves weight zero and decreases total degree. Thus their monomials $u_1,\ldots,u_m$ generate all such monomials by multiplication. They give a surjection $O[[U_1,\ldots,U_m]]\twoheadrightarrow B$. To see this for series, choose one factorization for each monomial. Factorizations of length bounded by $b$ have total $z$-degree at most $b\max_i\deg u_i$. Consequently grouping terms by their chosen factorization gives a power series and substitution is convergent. This also shows that $B$ is local and complete in its finitely generated maximal ideal $(\pi,u_1,\ldots,u_m)$. If $B$ is finite, $B/\pi B$ is Artinian local. Its maximal ideal is nilpotent and every map to the domain $k'[[t]]$ kills its image. [Integral presentation of the weight-zero ring][gr]
+
+Conversely suppose $u_i\notin\sqrt{\pi R}$. Choose a prime containing $\pi$ and avoiding $u_i$. Its quotient is a complete local domain in which the image $u$ is a nonzero nonunit. While the dimension is greater than one, choose an element of the maximal ideal outside the finitely many height-one primes containing $u$. These are precisely the minimal primes of $(u)$ by the principal ideal theorem. A minimal prime of the chosen nonzero element has height one and cannot contain $u$. Quotienting by it strictly lowers dimension and retains a positive-dimensional complete local domain with $u$ a nonzero nonunit. In dimension one, normalize. A complete Noetherian local domain is excellent, so its normalization is finite. It is local since it is a finite domain over a Henselian local ring, and is a complete DVR with finite residue field $k'$. It has characteristic $\ell$ and is $k'[[t]]$: lift the finite residue field by the simple roots of $X^{|k'|}-X$, choose a uniformizer $t$, and expand successively. This point contradicts the vanishing of $u_i$. [Normalized curve in the original proof][curve]
+
+Some $u_i^{b_i}$ therefore lies in $\pi R$ for each $i$. Taking the weight-zero coefficient of the multiplier shows $u_i^{b_i}\in\pi B$. Projection is legitimate in the quotient because the defining ideal is closed and homogeneous. A power of the maximal ideal of $B$ lies in $\pi B$, by expanding monomials in its displayed generators. The two adic topologies on $B$ consequently agree. Lift a finite residue-field basis of the Artinian algebra $B/\pi B$. Successive approximation in powers of $\pi$ and completeness of $O$ express any element of $B$ as an $O$-linear combination of these lifts. The argument gives module finiteness with all nilpotents retained. [Contraction of weight-zero relations][contract] · [Integral finiteness from the special fibre][co]
+
+<!--
+% END OFC1
+-->
+
+## The trace test on the original Galois group
+
+<!--
+% BEGIN OFC2
+-->
+
+<span id="claim:OFC2"></span>Let $r:G_{\mathbf Q}\to\operatorname{GL}_4(k'[[t]])$ be an allowed rank-four representation, reducing to four character constituents $\bar d_i$. Suppose that on some open subgroup all roots of all its characteristic polynomials are algebraic over $\mathbf F_\ell$. Then for all $x,g,h\in G_{\mathbf Q}$,
+$$
+ \operatorname{tr}\bigl(r(x)(r(g)r(h)-r(h)r(g))\bigr)=0.
+$$
+Indeed a positive power of each group element lies in that subgroup. Every eigenvalue of $r(g)$ is therefore algebraic over $\mathbf F_\ell$. The trace belongs to $k'[[t]]$ and is algebraic over $\mathbf F_\ell$. It equals its residue as a constant in $k'$: their difference has positive valuation and is algebraic over a finite field, whereas a nonzero algebraic element has finite multiplicative order. Thus the trace at $xgh$ is $\sum_i\bar d_i(x)\bar d_i(g)\bar d_i(h)$, the same as at $xhg$. At the allowed valuation point the prescribed inertia weights specialize to their residual values in equal characteristic: the cyclotomic powers and fixed finite characters take constant values after reduction. The same holds for the common twist restricted from the coefficient DVR. The maximal-ideal power containment of OTP4, together with the vanishing of the propagated ideal in OTP6, kills a power of the coefficient maximal ideal on the tower. The target $k'[[t]]$ is reduced, so that maximal ideal itself maps to zero. Thus the characteristic-polynomial coefficients on the open tower subgroup factor through the finite residue field, as required. [Finite ordinary weight fibre](ORDINARY_TOWER_PROPAGATION.md#claim:OTP4) [Original equal-characteristic trace calculation][trace] · [Hecke finiteness at the residual weight][hfin]
+
+The displayed identity excludes full matrix span over the fraction field or its algebraic closure. By linearity the left multiplier can be any element of that span. The trace pairing on $M_4$ is nondegenerate in every characteristic, as one sees from opposite matrix units. Hence all group matrices would commute, whereas they span a noncommutative algebra. The same test excludes full span of one diagonal block of a block representation. In the ordered planes $U=\langle e_0,e_2\rangle$ and $V=\langle e_1,e_3\rangle$ denote the blocks by $A_g,B_g$. The marked element $s$ separates their two spectra after reduction. For $p_B=\det(XI-B_s)$, $p_B(B_s)=0$ and $p_B(A_s)$ is invertible by coprimality. The group span is an algebra and contains $r(x)p_B(r(s))$. The trace test with this multiplier gives
+$$
+ \operatorname{tr}\bigl(A_xp_B(A_s)[A_g,A_h]\bigr)=0 .
+$$
+If the $A_x$ span $M_2$, so do the $A_xp_B(A_s)$. The same contradiction follows. When the constant polynomials were obtained for the companion of RBC2, they transfer to the two diagonal blocks because the companion has the same characteristic polynomial at every group element. This includes the case $\ell=3$. [Full and block trace pairings][pair] · [Construction of the companion](RANK_FOUR_BLOCK_COMPANION.md#claim:RBC2)
+
+<!--
+% END OFC2
+-->
+
+## Vanishing of the weight-zero monomials
+
+<!--
+% BEGIN OFC3
+-->
+
+<span id="claim:OFC3"></span>Assume the open-subgroup characteristic-polynomial input of OFC2 for every allowed equal-characteristic full-span point and every nonsplit companion of an allowed full-block point of the Case II datum. Then the original bidegree-zero algebra is finite over $O$ for every allowed lift.
+
+At a DVR point apply the matrix support argument RMS1. Its proof works in equal characteristic: the separated residual matrix supplies the spectral projectors used to isolate coordinates; the normalized lowest-valuation cross entry is a residual cocycle over the finite residue field, and the global vanishing in RMD3 holds after this finite scalar extension. Its local ordinary-line and coboundary argument uses only valuation and residual separation. Thus an isolated mutual pair joining the planes is impossible. Full span is excluded by OFC2. If the two within-plane entries $02,20$ both occur, the full-block alternative is block triangular. Projection to its diagonal blocks gives an allowed point with the same polynomials and full span on $U$. For the local flag one can either use the integral block projection of the source or specialize the first diagonal torus coordinate to zero after making the occurring cross-block weight positive. In this specialization the stable flag specializes by properness of the ordinary flag variety (with its closed stability and inertia-label equations). A resulting flag over the fraction field extends to the coefficient DVR by the same properness. RBC2 and OFC2 exclude this alternative as well. [Support and residual cocycle](RANK_FOUR_MATRIX_SUPPORT.md#claim:RMS1) · [Original block projection][block] · [Application to a DVR point][not]
+
+It remains to handle points for which only one of $ij,ji$ can occur for each $i\ne j$. Diagonal entries are then characters by matrix multiplication. Their image is finite. To see this, set $U_0=\ker\bar r_0\cap\ker\theta$, of finite index in $G_{\mathbf Q}$, where $\theta$ is the finite character of RMD1. At a prime away from $\ell$ the prescribed inertia kernel makes $r$ trivial on $I_p\cap U_0$. At $\ell$ the ordinary inertia characters are trivial on this intersection after reduction to characteristic $\ell$. The matrix is consequently unipotent there and its $\ell^2$-th power is the identity, since $\ell^2\ge4$. For $D=[G_{\mathbf Q}:U_0]\ell^2$, the $D$-th power of each diagonal character kills all inertia. Its reductions at every finite depth are everywhere unramified and hence trivial by class field theory of $\mathbf Q$. Separation in $k'[[t]]$ proves triviality of the powered character. The diagonal values are constants equal to their residual labels, so every centered diagonal entry is zero. [Original diagonal-character argument][diag]
+
+The strict relation $i\succ j$ for a surviving off-diagonal entry is transitive by the spectral projectors and has no cycles. It is reversed by the reflection $i\mapsto3-i$: the adjoint expresses the opposite reflected entry of $r(g^{-1})$ as the entry of $r(g)$ times a nonzero scalar and a sign. Choose integers $h_i$ strictly increasing in this order and put $H_i=h_i-h_{3-i}$. Then $H_i>H_j$ whenever $i\succ j$ and $H_0+H_3=H_1+H_2=0$. For the four coordinate weights $(1,1),(0,1),(1,0),(0,0)$ the functional with coefficients $(H_2-H_3,H_1-H_3)$ takes the values $H_i-H_3$ in order. It is strictly positive on **every** surviving off-diagonal entry weight. A weight-zero product of positive total degree must therefore include a zero entry. Applying OFC1 to the centered matrix-entry presentation proves finiteness of the universal weight-zero ring. Its image in the coefficient algebra of any allowed lift contains all products of total weight zero, including products in uncentered entries because centering a diagonal entry subtracts a scalar. That image is a finite $O$-module, and so is its $O$-subalgebra generated by these products since $O$ is Noetherian. [Symplectic ordering and invariant monomials][mono] · [Universal presentation and the map to each lift][univ] · [Comparison in the Roadmap][roadapp]
+
+<!--
+% END OFC3
+-->
+
+## Why a full block cannot occur in characteristic zero
+
+<!--
+% BEGIN OFC4
+-->
+
+<span id="claim:OFC4"></span>Suppose now that a characteristic-zero block point at twist $e\ge2$ has full span on the first plane $U$. Use the two planes, ordinary labels and similitude of RMD1. Assume that propagation for its companion gives an arithmetic Hecke specialization with the following definite-unitary base change on a finite CM tower. At good primes its Galois parameter is the semisimple sum of strings $\rho_i\varepsilon_\ell^{-j}$ for $0\le j<m_i$. When all strings have length one, the normalized spherical parameters come from unitary cuspidal representations with the same overall norm twist. The original arithmetic comparison identifies this parameter with the restriction of the companion up to a common character. These are the parts of the arithmetic comparison B6.04a,aa used in the block argument. [Source specialization and root estimate][pur] · [Base change for the arithmetic weight][bcroad]
+
+Assume as in the fitted datum that the multiset of four residual characters contains no pair related by $\bar\varepsilon_\ell$ on this CM group. A common twist of all four leaves the test unchanged. A string of length greater than one would supply adjacent copies $W,W\varepsilon_\ell^{-1}$. Each residual simple constituent of either copy is one of the four residual characters, since their combined residual semisimplification has those four factors. The two adjacent copies would give a forbidden pair. Hence all strings have length one. The unitary cuspidal bound at a spherical place of norm $q$ puts every normalized root strictly between $q^{-1/2}$ and $q^{1/2}$ in modulus. The ratios satisfy the same strict inequality after the common twist is removed, in the form $|x|<q|y|$ for every pair of roots. This also holds for reciprocal roots by taking the inequality in the opposite order. Pulling Frobenius up to residue degree $f$ raises both sides to the $f$-th power and replaces $q$ by $q^f$. In particular the bound applies at good rational primes split completely in the finite tower. [Original arithmetic point with the fixed multiplier][pur] · [Roadmap, exclusion of strings][roadzero]
+
+Compute the determinants of the **original** two blocks. At the local mark $s=\sigma_\ell$ the spectra of the two blocks are disjoint even after reduction. The projection to $U$ is a polynomial in $r(s)$, by Bézout applied to its two degree-two characteristic polynomials. It preserves the ordinary flag and acts on its successive lines by the scalars $1,0,1,0$, as seen from the residual labels. The analogous scalars for $V$ are $0,1,0,1$. These block projections commute with $r|_{D_\ell}$, so the determinants on inertia are the products of the respective ordinary characters. Their cyclotomic exponents are $(e+1)+1=e+2$ on $U$ and $e+0=e$ on $V$. After dividing by the corresponding cyclotomic powers their inertial images are finite at $\ell$, and are finite elsewhere by the prescribed inertia kernels. The remaining two characters have finite image by global class field theory: a common power kills inertia everywhere; modulo each finite coefficient depth it is then an unramified character of $\mathbf Q$ and is trivial. [Identification of the two determinants][blockdet] · [Global determinant obstruction in the source][obst]
+
+Choose a good prime split in the tower and in the fields of the two finite determinant factors. Write $Q$ for its norm and take arithmetic Frobenius. The products of the two pairs of root moduli are $Q^{e+2}$ and $Q^e$. Pair the first two roots with the last two and multiply the strict inequalities. This gives $Q^{e+2}<Q^2 Q^e$, which is impossible. Equality of characteristic polynomials transfers the contradiction from the companion back to the original point. This derives the required block exclusion from the arithmetic Hecke comparison without assuming that the block point itself has a cuspidal rank-four attachment. [Choice of the common Frobenius][good] · [Block exclusion in the archive][obst]
+
+<!--
+% END OFC4
+-->
+[fin]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CurveDVRSpecialization/FinCrit.lean#L122-L161
+[roadfin]: https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/docs/src/book/main.tex#L39992-L39998
+[gr]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/WPresGrZeroIsCOOfMemMaximalIdeal.lean#L71-L107
+[curve]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CurveDVRSpecialization/FinCrit.lean#L14-L72
+[contract]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CurveDVRSpecialization/FinCrit.lean#L100-L122
+[co]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/CommutativeAlgebra/CoFinite.lean#L105-L152
+[trace]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/ConTrace.lean#L94-L125
+[hfin]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/ConTrace.lean#L137-L185
+[pair]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/ConTrace.lean#L7-L93
+[block]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/BlockPart.lean#L192-L276
+[not]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/NotOver.lean#L51-L128
+[diag]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/DiagConst.lean#L149-L217
+[mono]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/DiagConst.lean#L14-L65
+[univ]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/PolynomialTori/UnivGr.lean#L58-L83
+[roadapp]: https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/docs/src/book/main.tex#L40393-L40407
+[pur]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/ModularityArgument/ThresholdArguments/DenseThresholdCases/VWinPm.lean#L19-L44
+[bcroad]: https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/docs/src/book/main.tex#L12145-L12172
+[roadzero]: https://github.com/rh-lean-roadmap/rh-lean-roadmap/blob/7278a66e0dff075ca2c42e65edcf503824ac2f44/docs/src/book/main.tex#L40425-L40435
+[blockdet]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/BlockDet.lean#L73-L154
+[obst]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/AdmissibleResidues/PosOfMulPosOfPos.lean#L231-L287
+[good]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AutomorphicArithmetic/AutomorphicVarieties/WeakShimuraTheory/CompactIntegralFields/FrobIn.lean#L31-L58
