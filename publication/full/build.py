@@ -73,6 +73,7 @@ def prepare_headers(name, document):
         if node["t"] == "Span":
             attr, body = node["c"]
             if not body and re.fullmatch(r"claim:[A-Z0-9]+", attr[0]):
+                mapping[attr[0]] = attr[0]
                 node.update(t="RawInline", c=["latex", latex_target(attr[0])])
         if node["t"] != "Header":
             continue

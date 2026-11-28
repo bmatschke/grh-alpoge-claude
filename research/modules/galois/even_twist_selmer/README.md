@@ -69,5 +69,44 @@ The strict groups are finite. On the original cohomological window the complete 
 | [SBE5](../../../../manuscript/notes/galois/STICKELBERGER_BOUNDS_FOR_SELMER_EXPONENTS.md#claim:SBE5) | Twists congruent to minus one admit a strict Kummer ideal-class test on the cyclic character field itself |
 | [SBE6](../../../../manuscript/notes/galois/STICKELBERGER_BOUNDS_FOR_SELMER_EXPONENTS.md#claim:SBE6) | The conductor-367 summand at three has order exactly three at every positive odd twist |
 | [XPM5](../../../../manuscript/notes/galois/EXCEPTIONAL_PRIMES_ON_THE_MOVING_HOST.md#claim:XPM5) | The explicit dyadic Bernoulli-unit threshold kills the residual outer extension at all twists |
+| [RAS2](../../../../manuscript/notes/galois/RANK_FOUR_AUTOMORPHIC_SUPPORT.md#claim:RAS2) | An allowed symplectic tangent satisfies the Bloch–Kato finite local conditions |
+| [RMD1](../../../../manuscript/notes/galois/RANK_FOUR_MARKED_DATUM.md#claim:RMD1) | The original two symplectic levels preserve the target line in each ordinary datum |
+| [RMD2](../../../../manuscript/notes/galois/RANK_FOUR_MARKED_DATUM.md#claim:RMD2) | A single dyadic character separates every cross-plane ratio at all marked Frobenius elements |
+| [RBC1](../../../../manuscript/notes/galois/RANK_FOUR_BLOCK_COMPANION.md#claim:RBC1) | The local lowering space of a block point has rank one and forces growth of the finite extension Selmer groups |
+| [RTF1](../../../../manuscript/notes/galois/RANK_FOUR_CASE_TWO_FIELDS.md#claim:RTF1) | The Case II real and CM fields have two unramified quadratic extensions and the real degree is explicit |
+| [RDC1](../../../../manuscript/notes/galois/RANK_FOUR_DEFORMATION_CHART.md#claim:RDC1) | The symplectic local lifting germs have dimensions ten and fourteen with specified root multiplicities |
+| [RMD3](../../../../manuscript/notes/galois/RANK_FOUR_MARKED_DATUM.md#claim:RMD3) | The six cross-block residual extension groups vanish in Cases II and III |
+| [RSL1](../../../../manuscript/notes/galois/RANK_FOUR_STRICT_LENGTH.md#claim:RSL1) | A separated mark and bounded local coboundaries give integral representatives for every finite strict submodule |
+| [RBC2](../../../../manuscript/notes/galois/RANK_FOUR_BLOCK_COMPANION.md#claim:RBC2) | A primitive compatible cocycle produces a nonsplit companion with the same characteristic polynomials and local inertia |
+| [RTF2](../../../../manuscript/notes/galois/RANK_FOUR_CASE_TWO_FIELDS.md#claim:RTF2) | One element in the full cyclotomic kernel separates the four residual characters throughout the twist progression |
+| [RFP1](../../../../manuscript/notes/galois/RANK_FOUR_FRAMED_PRESENTATION.md#claim:RFP1) | The framed tangent space and the local obstruction triples control the variables and equations of the original symplectic lift |
+| [RMS1](../../../../manuscript/notes/galois/RANK_FOUR_MATRIX_SUPPORT.md#claim:RMS1) | No isolated mutual cross-block pair occurs at an integral symplectic point |
+| [RAS1](../../../../manuscript/notes/galois/RANK_FOUR_AUTOMORPHIC_SUPPORT.md#claim:RAS1) | A residual marking proves cyclotomic irreducibility in Case II by a Vandermonde argument |
+| [RHS1](../../../../manuscript/notes/galois/RANK_FOUR_HILBERT_SEED.md#claim:RHS1) | Opposite stabilizations of the Hilbert Eisenstein series force a cuspidal parallel-weight lift in Case II |
+| [RRL1](../../../../manuscript/notes/galois/RANK_FOUR_RATIONAL_LATTICE.md#claim:RRL1) | A symplectic eigenbasis retains the ordered integral flag and supplies three root directions before choosing the lattice |
+| [RDC2](../../../../manuscript/notes/galois/RANK_FOUR_DEFORMATION_CHART.md#claim:RDC2) | The integral symplectic chart quotient admits the exact root and equation counts and preserves integral origin derivations |
+| [RMS2](../../../../manuscript/notes/galois/RANK_FOUR_MATRIX_SUPPORT.md#claim:RMS2) | The triangular supports have a single strict sign distinguished on marked inertia |
+| [RAS3](../../../../manuscript/notes/galois/RANK_FOUR_AUTOMORPHIC_SUPPORT.md#claim:RAS3) | A cuspidal quadratic attachment implies innerness of every allowed tangent in Case II |
+| [RHS2](../../../../manuscript/notes/galois/RANK_FOUR_HILBERT_SEED.md#claim:RHS2) | Definite quaternionic traces compare parallel and mixed weight at both ordinary places |
+| [RLT1](../../../../manuscript/notes/galois/RANK_FOUR_FIRST_TOWER_POINT.md#claim:RLT1) | A diagonal symplectic lattice change forces the rational support and the nontrivial local alternative |
+| [RDC3](../../../../manuscript/notes/galois/RANK_FOUR_DEFORMATION_CHART.md#claim:RDC3) | First-degree-zero restriction gives a finitely generated integral algebra and contracts its marked relations without a denominator |
+| [RSL2](../../../../manuscript/notes/galois/RANK_FOUR_STRICT_LENGTH.md#claim:RSL2) | The two lower symplectic entries give exact one-parameter families and integral lifts of the strict derivatives |
+| [RHS3](../../../../manuscript/notes/galois/RANK_FOUR_HILBERT_SEED.md#claim:RHS3) | A Hecke polynomial detects the same ordinary eigensystem in mixed weight |
+| [RLT2](../../../../manuscript/notes/galois/RANK_FOUR_FIRST_TOWER_POINT.md#claim:RLT2) | Restriction to a fitted tower transports the ordinary flags and preserves the first residual point alternatives |
+| [RDC4](../../../../manuscript/notes/galois/RANK_FOUR_DEFORMATION_CHART.md#claim:RDC4) | The restricted rational cotangent gains one direction in each of weights one and two through quadratic root pairs |
+| [RMS3](../../../../manuscript/notes/galois/RANK_FOUR_MATRIX_SUPPORT.md#claim:RMS3) | A two-sided algebra point has full matrix span on the integral finiteness and block exclusion hypotheses |
+| [RSL3](../../../../manuscript/notes/galois/RANK_FOUR_STRICT_LENGTH.md#claim:RSL3) | The elementary divisors of the saturated negative cotangent quotient dominate the strict group |
+| [RHS4](../../../../manuscript/notes/galois/RANK_FOUR_HILBERT_SEED.md#claim:RHS4) | The induced symplectic seed is irreducible on the full cyclotomic kernel and automorphic up to the specified twist, using ordinary local-global attachment |
+| [RMS4](../../../../manuscript/notes/galois/RANK_FOUR_MATRIX_SUPPORT.md#claim:RMS4) | At the diagonal point the negative and zero relations span the rational cotangent spaces |
+| [RAS4](../../../../manuscript/notes/galois/RANK_FOUR_AUTOMORPHIC_SUPPORT.md#claim:RAS4) | Two-sided marked tangents are exactly orbit tangents and each isomorphism class determines a single orbit |
+| [RMS5](../../../../manuscript/notes/galois/RANK_FOUR_MATRIX_SUPPORT.md#claim:RMS5) | The marked diagonal entry excludes opposite strict signs in a fixed-point fibre |
+| [RHS5](../../../../manuscript/notes/galois/RANK_FOUR_HILBERT_SEED.md#claim:RHS5) | The induced seed realizes the marked Case II root alternative, both symplectic ordinary flags and the required inertia kernel |
+| [RIM1](../../../../manuscript/notes/galois/RANK_FOUR_INTERSECTION_MULTIPLICITY.md#claim:RIM1) | A leading-term quotient computes the exact three-graded ranks at the symplectic origin |
+| [RIM2](../../../../manuscript/notes/galois/RANK_FOUR_INTERSECTION_MULTIPLICITY.md#claim:RIM2) | The weighted Koszul intersection at the origin is at least two to the power of the two root counts times the cotangent length |
+| [RIM3](../../../../manuscript/notes/galois/RANK_FOUR_INTERSECTION_MULTIPLICITY.md#claim:RIM3) | The rank-four orbit hypotheses give admissibility and force every horizontal intersection onto the two-sided locus |
+| [RIM4](../../../../manuscript/notes/galois/RANK_FOUR_INTERSECTION_MULTIPLICITY.md#claim:RIM4) | Two-sided orbit valuations bound the integral negative cotangent length with absolute factor two under the marked point hypotheses |
+| [RAS5](../../../../manuscript/notes/galois/RANK_FOUR_AUTOMORPHIC_SUPPORT.md#claim:RAS5) | A common trace integer gives the full moving Case II window bound on the specified integral and spectrum inputs |
+| [RAS6](../../../../manuscript/notes/galois/RANK_FOUR_AUTOMORPHIC_SUPPORT.md#claim:RAS6) | A single split imaginary quadratic field counts the entire late exceptional-prime Case II family with at most two rational lifts per system |
+| [RAS7](../../../../manuscript/notes/galois/RANK_FOUR_AUTOMORPHIC_SUPPORT.md#claim:RAS7) | The integral split Frobenius trace and the fixed CM count prove the moving Case II spectrum bound from a single weak cuspidal attachment |
 
 The manifest binds the claim paragraphs and their formal source ranges to this revision. The closure file lists the inputs used in passing to the downstream conclusion. [Claim manifest](claims.json) · [Provenance](provenance.json) · [Source locators](source_locators.txt) · [Published inputs](published_inputs.json) · [Closure and retained hypotheses](closure.json) · [Source review](source_review.md)
