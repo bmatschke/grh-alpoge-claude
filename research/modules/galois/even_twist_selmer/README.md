@@ -247,5 +247,22 @@ The strict groups are finite. On the original cohomological window the complete 
 | [LFP5](../../../../manuscript/notes/galois/LINKED_SPECIAL_FIBRE_PATHS.md#claim:LFP5) | Connectedness of the residual fibre globalizes local Hecke containment at one distinguished level |
 | [LAE2](../../../../manuscript/notes/galois/LINKED_ARITHMETIC_ENDPOINTS.md#claim:LAE2) | The equal-characteristic polynomial on the fixed Gaussian subgroup in all prime types |
 | [LAE3](../../../../manuscript/notes/galois/LINKED_ARITHMETIC_ENDPOINTS.md#claim:LAE3) | Irreducible arithmetic points and their cuspidal witness on the two distinguished levels |
+| [NLE1](../../../../manuscript/notes/galois/NONRESONANT_LINKED_ENDPOINTS.md#claim:NLE1) | A first-count CM tower with a common mark, two strict classes and totally ramified local extensions at the coefficient prime |
+| [NLE2](../../../../manuscript/notes/galois/NONRESONANT_LINKED_ENDPOINTS.md#claim:NLE2) | The two first-count arithmetic seeds with the actual sign field and fixed polarizing twists |
+| [NMC1](../../../../manuscript/notes/galois/NONRESONANT_MARKED_COMPONENT.md#claim:NMC1) | One nonresonant mark and integral ordered projector equations on the rank-three local frame |
+| [NLE3](../../../../manuscript/notes/galois/NONRESONANT_LINKED_ENDPOINTS.md#claim:NLE3) | The equal-characteristic and cuspidal conclusions in the two ranks on the first-count tower |
+| [NMC2](../../../../manuscript/notes/galois/NONRESONANT_MARKED_COMPONENT.md#claim:NMC2) | The unique distinguished crystalline branch, its split and inert lifting, and five framed tangent dimensions |
+| [NIR1](../../../../manuscript/notes/galois/NONRESONANT_IRREDUCIBLE_RIGIDITY.md#claim:NIR1) | An irreducible first-count point remains irreducible on the full cyclotomic kernel |
+| [NIC3](../../../../manuscript/notes/galois/NONRESONANT_INTEGRAL_COMPARISON.md#claim:NIC3) | A two-sided reducible point extends its outer plane to an odd rational block with unique marked torus orbit |
+| [NLE4](../../../../manuscript/notes/galois/NONRESONANT_LINKED_ENDPOINTS.md#claim:NLE4) | The first-count local witness descends to the sign field at every required place |
+| [NMC3](../../../../manuscript/notes/galois/NONRESONANT_MARKED_COMPONENT.md#claim:NMC3) | Ordinary flags in the actual lattice and integral representatives on the original marked component |
+| [NIC1](../../../../manuscript/notes/galois/NONRESONANT_INTEGRAL_COMPARISON.md#claim:NIC1) | Relative global obstructions and eight marking equations give the five integral model counts |
+| [NIR2](../../../../manuscript/notes/galois/NONRESONANT_IRREDUCIBLE_RIGIDITY.md#claim:NIR2) | The Type I flag is unlinked and every permissible adjoint tangent is inner, including at twist one |
+| [NMC4](../../../../manuscript/notes/galois/NONRESONANT_MARKED_COMPONENT.md#claim:NMC4) | The marked rational corner, its residual shapes, and irreducibility on the linked cyclotomic kernel |
+| [NIC2](../../../../manuscript/notes/galois/NONRESONANT_INTEGRAL_COMPARISON.md#claim:NIC2) | Each strict torsion class lifts integrally on the ambient local component and is bounded by the same Smith length |
+| [NMC5](../../../../manuscript/notes/galois/NONRESONANT_MARKED_COMPONENT.md#claim:NMC5) | The descended normalized newform and the quadratic witness for the same nonresonant outer corner |
+| [NIC4](../../../../manuscript/notes/galois/NONRESONANT_INTEGRAL_COMPARISON.md#claim:NIC4) | Kato and polarized adjoint vanishing kill all ordinary block tangents outside the marked torus |
+| [NIC5](../../../../manuscript/notes/galois/NONRESONANT_INTEGRAL_COMPARISON.md#claim:NIC5) | The two types of integral marked orbit give the single-character nonresonant trace inequality |
+| [NRW1](../../../../manuscript/notes/galois/NONRESONANT_WINDOW_SUM.md#claim:NRW1) | On the original window the one-character inequality bounds the entire nonresonant relative strict contribution |
 
 The manifest binds the claim paragraphs and their formal source ranges to this revision. The closure file lists the inputs used in passing to the downstream conclusion. [Claim manifest](claims.json) · [Provenance](provenance.json) · [Source locators](source_locators.txt) · [Published inputs](published_inputs.json) · [Closure and retained hypotheses](closure.json) · [Source review](source_review.md)
