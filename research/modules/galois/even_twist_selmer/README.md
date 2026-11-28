@@ -217,5 +217,35 @@ The strict groups are finite. On the original cohomological window the complete 
 | [GWW1](../../../../manuscript/notes/galois/GAUSSIAN_TWIST_ONE_WINDOW.md#claim:GWW1) | The Gaussian bound transfers integrally to the full twist-one relative quotient on the original host |
 | [GWW2](../../../../manuscript/notes/galois/GAUSSIAN_TWIST_ONE_WINDOW.md#claim:GWW2) | The common Gaussian endpoints complete the same-window Selmer estimate with the stated conductor-one and nonresonant inputs |
 | [GWW3](../../../../manuscript/notes/galois/GAUSSIAN_TWIST_ONE_WINDOW.md#claim:GWW3) | Roadmap B6.51a with its named inputs supplies both Gaussian endpoints at the same mark on the linked host |
+| [LTC4](../../../../manuscript/notes/galois/LINKED_TWO_BLOCK_COMPONENTS.md#claim:LTC4) | Rank-two fixed-weight finiteness supplies a coefficient ideal on every outer-plane-plus-middle component |
+| [LFP1](../../../../manuscript/notes/galois/LINKED_SPECIAL_FIBRE_PATHS.md#claim:LFP1) | Negative-weight powers force every homogeneous irreducible branch to meet the residual fibre |
+| [LOS1](../../../../manuscript/notes/galois/LINKED_ORDINARY_SEEDS.md#claim:LOS1) | Two ordinary Eisenstein congruence newforms on the Gaussian linked level at every odd prime |
+| [LTC1](../../../../manuscript/notes/galois/LINKED_TWO_BLOCK_COMPONENTS.md#claim:LTC1) | Parity of tangent variables and relations at the marked Gaussian block point |
+| [LCV1](../../../../manuscript/notes/galois/LINKED_ORDINARY_CURVES.md#claim:LCV1) | Dimension cuts produce a single curve avoiding both triangular loci and every local character coincidence |
+| [LFP2](../../../../manuscript/notes/galois/LINKED_SPECIAL_FIBRE_PATHS.md#claim:LFP2) | A strict cocycle joins every residual point in both ranks to one marked lower triangular point |
+| [LOS2](../../../../manuscript/notes/galois/LINKED_ORDINARY_SEEDS.md#claim:LOS2) | Irreducible rank-two Gaussian seed with normalized ordinary flag and polarizing character |
+| [LTC2](../../../../manuscript/notes/galois/LINKED_TWO_BLOCK_COMPONENTS.md#claim:LTC2) | The singular-matrix section contains every nonblock prime and has large connected intersections |
+| [LCV2](../../../../manuscript/notes/galois/LINKED_ORDINARY_CURVES.md#claim:LCV2) | Prime-rank irreducibility and ordinary separation persist on every open subgroup of the cyclotomic kernel |
+| [LFP3](../../../../manuscript/notes/galois/LINKED_SPECIAL_FIBRE_PATHS.md#claim:LFP3) | A marked unipotent conjugation deforms each rank-three block point to a nonblock point |
+| [LOS3](../../../../manuscript/notes/galois/LINKED_ORDINARY_SEEDS.md#claim:LOS3) | Open-subgroup irreducibility, integral polarization and ordered characters of the Gaussian adjoint seed |
+| [LTC3](../../../../manuscript/notes/galois/LINKED_TWO_BLOCK_COMPONENTS.md#claim:LTC3) | A transverse odd derivation gives a nonsplit module for the closed coefficient equation algebra |
+| [LCV3](../../../../manuscript/notes/galois/LINKED_ORDINARY_CURVES.md#claim:LCV3) | Regular elements occur in each open coset and the distinguished twisted intertwiner vanishes |
+| [LAC5](../../../../manuscript/notes/galois/LINKED_AUXILIARY_COMPARISON.md#claim:LAC5) | Excluded inertia, including the distinguished principal level and repeated tame characters, on the full base Hecke algebra |
+| [LOS4](../../../../manuscript/notes/galois/LINKED_ORDINARY_SEEDS.md#claim:LOS4) | Cuspidal attachments, all-place toral support and potential unlinking for both Gaussian seeds |
+| [LHS1](../../../../manuscript/notes/galois/LINKED_SEED_HECKE_SUPPORT.md#claim:LHS1) | The two twisted Gaussian seeds define ordered points of each distinguished determinant ring |
+| [LAC1](../../../../manuscript/notes/galois/LINKED_AUXILIARY_COMPARISON.md#claim:LAC1) | One signed trace-detecting tuple and one set of split auxiliary primes for each linked chain |
+| [LTC5](../../../../manuscript/notes/galois/LINKED_TWO_BLOCK_COMPONENTS.md#claim:LTC5) | A shared intersection admits a separating curve with the required prime-rank or two-block tests |
+| [LAE1](../../../../manuscript/notes/galois/LINKED_ARITHMETIC_ENDPOINTS.md#claim:LAE1) | Surjectivity of the linked coefficient map and the fixed-weight radical on both levels |
+| [LHS2](../../../../manuscript/notes/galois/LINKED_SEED_HECKE_SUPPORT.md#claim:LHS2) | The Gaussian seeds realize the spherical and tame local types on both distinguished levels |
+| [LHS3](../../../../manuscript/notes/galois/LINKED_SEED_HECKE_SUPPORT.md#claim:LHS3) | The ordered ordinary chamber characters of the rank-two and adjoint seeds |
+| [LAC2](../../../../manuscript/notes/galois/LINKED_AUXILIARY_COMPARISON.md#claim:LAC2) | The signed first Selmer bound and propagation through a supported irreducible linked curve |
+| [LTC6](../../../../manuscript/notes/galois/LINKED_TWO_BLOCK_COMPONENTS.md#claim:LTC6) | Hecke containment propagates between irreducible branches across thick block components on one marked chart |
+| [LHS4](../../../../manuscript/notes/galois/LINKED_SEED_HECKE_SUPPORT.md#claim:LHS4) | The actual Hecke ideals in both runs admit the required irreducible seed specialization |
+| [LAC3](../../../../manuscript/notes/galois/LINKED_AUXILIARY_COMPARISON.md#claim:LAC3) | Odd obstruction quotients and a common ordinary lift of a tuple in codimension at most g |
+| [LFP4](../../../../manuscript/notes/galois/LINKED_SPECIAL_FIBRE_PATHS.md#claim:LFP4) | A classical seed gives a type I branch of completed dimension nd plus two |
+| [LAC4](../../../../manuscript/notes/galois/LINKED_AUXILIARY_COMPARISON.md#claim:LAC4) | Signed row tests and the common auxiliary Hecke comparison across the linked chain |
+| [LFP5](../../../../manuscript/notes/galois/LINKED_SPECIAL_FIBRE_PATHS.md#claim:LFP5) | Connectedness of the residual fibre globalizes local Hecke containment at one distinguished level |
+| [LAE2](../../../../manuscript/notes/galois/LINKED_ARITHMETIC_ENDPOINTS.md#claim:LAE2) | The equal-characteristic polynomial on the fixed Gaussian subgroup in all prime types |
+| [LAE3](../../../../manuscript/notes/galois/LINKED_ARITHMETIC_ENDPOINTS.md#claim:LAE3) | Irreducible arithmetic points and their cuspidal witness on the two distinguished levels |
 
 The manifest binds the claim paragraphs and their formal source ranges to this revision. The closure file lists the inputs used in passing to the downstream conclusion. [Claim manifest](claims.json) · [Provenance](provenance.json) · [Source locators](source_locators.txt) · [Published inputs](published_inputs.json) · [Closure and retained hypotheses](closure.json) · [Source review](source_review.md)
