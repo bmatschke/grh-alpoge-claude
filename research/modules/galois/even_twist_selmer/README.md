@@ -264,5 +264,13 @@ The strict groups are finite. On the original cohomological window the complete 
 | [NIC4](../../../../manuscript/notes/galois/NONRESONANT_INTEGRAL_COMPARISON.md#claim:NIC4) | Kato and polarized adjoint vanishing kill all ordinary block tangents outside the marked torus |
 | [NIC5](../../../../manuscript/notes/galois/NONRESONANT_INTEGRAL_COMPARISON.md#claim:NIC5) | The two types of integral marked orbit give the single-character nonresonant trace inequality |
 | [NRW1](../../../../manuscript/notes/galois/NONRESONANT_WINDOW_SUM.md#claim:NRW1) | On the original window the one-character inequality bounds the entire nonresonant relative strict contribution |
+| [CZT1](../../../../manuscript/notes/galois/CONDUCTOR_ONE_TRIVIAL_CHARACTER.md#claim:CZT1) | Finite residual representatives for divisible strict Selmer classes in conductor-one Class Z |
+| [CSS1](../../../../manuscript/notes/galois/CONDUCTOR_ONE_STRICT_SUM.md#claim:CSS1) | Every character of the conductor-one host gives an absolute rational strict summand at every odd prime |
+| [CZT2](../../../../manuscript/notes/galois/CONDUCTOR_ONE_TRIVIAL_CHARACTER.md#claim:CZT2) | The local cyclotomic bound is a global coboundary when the residual action is trivial |
+| [CSS3](../../../../manuscript/notes/galois/CONDUCTOR_ONE_STRICT_SUM.md#claim:CSS3) | The full strict groups on the real dyadic layers and the fixed-prime character counts cover every exceptional prime |
+| [CZT3](../../../../manuscript/notes/galois/CONDUCTOR_ONE_TRIVIAL_CHARACTER.md#claim:CZT3) | Uniform real quadratic class-number bound and vanishing of the remaining trivial-character resonances |
+| [CSS2](../../../../manuscript/notes/galois/CONDUCTOR_ONE_STRICT_SUM.md#claim:CSS2) | The original individual counts and the trivial-character vanishing bound every nonexceptional odd prime on the absolute host |
+| [CSS4](../../../../manuscript/notes/galois/CONDUCTOR_ONE_STRICT_SUM.md#claim:CSS4) | The full absolute conductor-one strict sum meets every fixed window allowance on the original prime pair for the ambient character |
+| [SWH1](../../../../manuscript/notes/galois/STRICT_SELMER_HEIGHT_ON_THE_ORIGINAL_WINDOW.md#claim:SWH1) | Absolute strict Selmer height on one original interval for every fixed primitive character |
 
 The manifest binds the claim paragraphs and their formal source ranges to this revision. The closure file lists the inputs used in passing to the downstream conclusion. [Claim manifest](claims.json) · [Provenance](provenance.json) · [Source locators](source_locators.txt) · [Published inputs](published_inputs.json) · [Closure and retained hypotheses](closure.json) · [Source review](source_review.md)
