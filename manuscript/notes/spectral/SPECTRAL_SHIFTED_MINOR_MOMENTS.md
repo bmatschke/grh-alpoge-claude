@@ -1,5 +1,7 @@
 # The squared real-place amplitude at the required counting moment
 
+The [ordered-pair moment proof](FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE76) also treats an arbitrary monomial of physical leading minors at its prescribed representative, including merged cells. It uses Brox’s pointwise theorem for the terminal amplitudes and checks its permitted shifts against the original row parameters.
+
 Let the original local datum satisfy the supplied eventual family hypotheses, including the Haar tie, and require the original discrete series to have arithmetic formal degree as in `ForAmp`. Write $n=k+m-1$, $s=m/2$, $B=b^{C_\beta}$ for a fixed envelope, and $H=b^{C_Hm^2}$. Distinguish the fixed exponent bounding the input terminal sizes, $T_{p,1},T_{q,1}\le B^{2|C_{\rm in}|m}$, from the output constant $C_H$. Set $\sigma=\prod_{l=1}^s\max(1,d_l/H)$, where the omitted zeroth minor equals one. Then, from the wave-shortening and terminal-moment inputs in the [unweighted proof](SPECTRAL_ORDINARY_SQUARED_AMPLITUDE.md) and the signed one-step expansion for all leading minors, one obtains
 $$
    \frac{\eta G^k\|J_\gamma\|_{\rm HS}^2}{d}

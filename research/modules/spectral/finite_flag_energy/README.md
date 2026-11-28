@@ -1,5 +1,7 @@
 # Uniform spectral estimates on finite flag towers
 
+FBE76–79 apply the external two-word physical pointwise theorem on the original shifted gap range. They derive positive-Gram minor moments, the occupied-block height loss with the reciprocal covolume, the signed positive-defect bound and the equal-word scalar bound. With the original absolute two-flag integral and the stated finite pair inputs they bound the generic nonscalar corank-one and higher-corank positive-Gram sums. The local pointwise theorem retains its wave, compact cutoff and period hypotheses, and the absolute integral retains its flag and Bessel length hypotheses. The arithmetic mass ties, integral frame estimates, term classification and dimension window are used as stated. The different-word scalar coefficient-one bound, the zero-Gram terms and loop products are separate inputs to the full Gram endpoint.
+
 FBE73–75 derive the local discriminant cancellation, the definite-complement formula for the represented primitive two-flag mean, and the squared row weights of each attained tuple of inner data. The mean uses the definite Hermitian genus mass formula. The signed global energy still uses the real orbital estimates, the family and its term classification.
 
 FBE69 tracks word scalars and phases through the signed blocks and loop products under an identified term expansion. FBE70 tests the distinction between averaged spanning and the designated original word inequality. The signed orbital estimates still require their stated measured-family hypotheses.
@@ -83,5 +85,9 @@ FBE20–42 derive the signed recursion, finite terminal row, two-word operator, 
 | [FBE73](../../../../manuscript/notes/spectral/FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE73) | The local self-density equals the discriminant isometry order times the unimodular-block density |
 | [FBE74](../../../../manuscript/notes/spectral/FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE74) | The primitive two-flag mean at a represented nonsingular cross matrix follows from the definite complement mass |
 | [FBE75](../../../../manuscript/notes/spectral/FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE75) | The squared original row weights over each attained inner tuple equal its reference genus mass times the local volume ratios |
+| [FBE76](../../../../manuscript/notes/spectral/FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE76) | A two-word physical orbital coefficient has all prescribed leading-minor moments on every represented positive-Gram cell |
+| [FBE77](../../../../manuscript/notes/spectral/FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE77) | The represented positive-Gram point sum retains the reciprocal covolume and pays height loss only at occupied ends |
+| [FBE78](../../../../manuscript/notes/spectral/FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE78) | The signed positive-defect and equal-word scalar energies satisfy block-count-sensitive bounds on their whole point fibres |
+| [FBE79](../../../../manuscript/notes/spectral/FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE79) | The physical moments and absolute integral give both angular factors and suppress the nonscalar and higher-corank positive-Gram sums |
 
 The manifest binds the claim paragraphs and their formal source ranges to this revision. The closure file lists the inputs used in passing to the downstream conclusion. [Claim manifest](claims.json) · [Provenance](provenance.json) · [Source locators](source_locators.txt) · [Published inputs](published_inputs.json) · [Closure and retained hypotheses](closure.json) · [Source review](source_review.md)

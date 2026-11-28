@@ -1,5 +1,7 @@
 # Generic mass and weighted real energy on represented corank-one rows
 
+The [ordered-pair moment and weighted point estimate](FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE76) supply the positive-Gram real input to this argument from Brox’s local pointwise theorem on the original gap range. For points with at most $a$ block ends, the [resulting signed estimate](FLAG_BLOCK_ENERGY_AND_CUTOFF.md#claim:FBE78) has exponent $O(fm^4(1+a))$.
+
 Fix a represented positive nonsingular point $\gamma$ for one pair of words in the tied construction. Write $n=r+1=m/2$, $f=[F:\mathbb Q]$, $\rho=\operatorname{rd}(E)$ and $g=g_0g_1$. The block lengths are $s_1,\ldots,s_l$, with ends $j_i=s_1+\cdots+s_i$ and $j_0=0$. Use the matched finite family, the definite Hermitian genus mass formula in its integral normalizations, and the standing hypotheses $k\ge4r+7$, $k\ge m+f+5$, $T_u\equiv T_v\bmod g^2$. Put
 $$
  L(s_l)=g^{2f[n(n-1)-(s_l-1)]},\quad

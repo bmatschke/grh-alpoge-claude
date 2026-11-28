@@ -1837,3 +1837,132 @@ Applying this equality to the squared modulus of the finite signed product in th
 [gg-keys]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/RowWeightsLocalOrbitsSumEqGenusMass.lean#L143-L183
 [gg-product]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/MassGenusRestrictedProduct.lean#L151-L179
 [gg-attain]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/UnfoldingIdentityMatchedFamilyClosedTerms.lean#L149-L181
+
+## The real point estimate for two prescribed words
+
+<!--
+% BEGIN FBE76
+-->
+
+<span id="claim:FBE76"></span>Fix an ordered pair of words on a selected row. Write $s=r+1$, $m=2s$, $n=k+2s-1$ and let $b$ be the original size parameter. At one real place let $p_\tau$ be the physical point weight, $G_\tau>0$ the physical Gram factor, $d_j$ the absolute physical leading minor of length $j$, $J_\tau$ the scale-one orbital operator and $M_\tau$ its big-cell squared integral. Use Brox's local pointwise theorem (PA3) on its stated range of shifts, with its compact Fourier, spectral, cutoff and moment inputs. There are fixed constants $A_0,C_0,C_D$ such that, for any fixed $C_{\rm pr}$, eventually the following holds. Choose nonnegative integers $t_j$ with $t=\sum_{j=1}^s t_j\le C_{\rm pr}km^2$. Then on every represented positive-Gram cell,
+$$
+ p_\tau\|J_\tau\|_{\rm HS}^2\prod_{j=1}^s d_j^{2t_j}
+ \ \le\ M_\tau\, b^{C_0m^4+2C_Dm^2t}
+                   \max(1,G_\tau^{-1})^{A_0m^2}.
+$$
+The three constants precede $C_{\rm pr}$; the threshold for the row can depend on it. The roots have their original quotient measures. The same estimate holds at every point of a merged block, with $0^0=1$. [Brox, exact pointwise theorem and its reserve][sp-PA] · [Formal displaced-parameter statement][sp-shift]
+
+To check the reserve, write $C_q\ge200$ for the fixed moment constant. Brox uses $q_0=C_q^{-1}\min(h_{\rm NC}/(C_q\sqrt m),g_{\rm cloud})$. Here the cloud-gap set is nonempty and its elements are gaps between different spectral coordinates. The original all-gap lower bound is $C_\ell k m^4+nm^{10}$, and the opposite-sign gap is at least $C_\ell n^{19}f^5\log b$, where $f=[F:\mathbf Q]$. Even after the two fixed divisors in $q_0$, these bounds eventually exceed each of $st+s(48s^2+s+1)$ and $200st$. Indeed $st=O_{C_{\rm pr}}(km^3)$ and $m\to\infty$. Every summand in $\prod_j D_j^{t_j}F$ has parameter displacement of one-norm at most $\sum_j jt_j\le st$: each exterior factor adds ones in $j$ distinct coordinates. Every intermediate partial product has the same reserve. The additional moment gap $C_g^{\rm mom}m(t+48s^2)$ is likewise $O_{C_{\rm pr}}(km^3)$. The original anchor and its compact cut stay fixed. For distinct compact types the separating cut is present at this anchor. At equal compact types (PA3) uses the two Wigner contractions of degree at most $30s^2+6$, already allowed in the $48s^2$ margin. The analytic size $b^{\max(2,C_w)}$ is a fixed power of $b$ and is absorbed into the three displayed constants. [Original all-gap bound][sp-all] · [Opposite-sign bound][sp-nc] · [Shift budget and the two types][sp-res]
+
+Here is why the moment controls the prescribed point separately from its radial integral. For one minor, tensor the group coefficient with the matrix coefficient of the $j$th exterior power between the two frame vectors. The minor is constant on the two unipotent orbits, including on a merged cell. The finite signed Pieri decomposition is an equality of group coefficients. Applying the absolutely convergent orbital integral to the equality at that representative therefore commutes with the finite sum. In the period normalization the sum of the absolute coefficients of the resulting unit-radial vectors is at most $b^{C_Dm^2}$: the two exterior period bounds, the factor $\sqrt{d_\lambda/d_{\lambda+\mathbf1_I}}$ of formal degrees and the sum over $I$ are calculated in the [physical one-step estimate](SPECTRAL_SHIFTED_MINOR_MOMENTS.md#cost-of-one-exterior-power-step-in-the-physical-frame). Equivalently Brox's (AP3)–(AP5) give the same identity on every represented cell from the two equivariant period functionals. Branches with zero radial mass have zero orbital value by (PA3). For nonzero mass normalize before the step. Iteration bounds the total absolute coefficient along the paths by $b^{C_Dm^2t}$, even when several paths end at the same parameter. Apply (PA3) to each endpoint, take the triangle inequality and square once. The unit-radial estimate thereby gives the displayed inequality. The coefficient realizing the original ordered pair and its section norm is the same at every point. Both sides scale by the same squared period scalar, also when $M_\tau=0$. [All-cell period identity][sp-Pieri] · [Original one-step coefficients][sp-step] · [Exact two-word normalization][sp-norm]
+
+<!--
+% END FBE76
+-->
+
+## The cost of the occupied block ends
+
+<!--
+% BEGIN FBE77
+-->
+
+<span id="claim:FBE77"></span>Let $\mathcal P_a$ be any set of distinct represented positive-Gram points of an ordered pair with at most $a$ blocks, $1\le a\le s$. Take the weights $p=\prod_\tau p_\tau$, $w$, and the finite height $H$ of the [weighted corank-one calculation](SPECTRAL_WEIGHTED_CORANK_ONE_ENERGY.md). Put $g=g_0g_1$, $\rho=\operatorname{rd}(E)$, and $R_0=(9^f+2)^s/(g^{2rf}\rho^{2frs})$. With the local input of FBE76, for $0\le e\le C_e m^2$ and sufficiently late rows,
+$$
+ \sum_{\gamma\in\mathcal P_a}
+    w(\gamma) H(\gamma)^e p(\gamma)
+                    \prod_\tau\|J_\tau(\gamma)\|_{\rm HS}^2
+ \ \le\ R_0\, b^{C f(m^4+e m^2(a+1))}\prod_\tau M_\tau .
+$$
+In particular the full unweighted point sum has fourth-power loss in $m$. For bounded $a$ even the weight $H^{C_e m^2}$ fits that fourth-power loss. Brox's (AP8) assigns individual powers to the large minors. Keeping the number of occupied ends gives the dependence on $a,e$ above and retains the reciprocal covolume $R_0$. [Minor selection in the other reconstruction][sp-selection] · [Original unweighted and weighted targets][sp-rot]
+
+In detail, at each point let $I$ be its block ends, including $s$. Write $d_{\tau j}=\rho^{-u(j)}|\tau D_j|$ with $u(j)=j(2r+1-j)$ and $D_j$ the raw leading minor. Put $A=\lceil A_0m^2\rceil$, $E=\lceil e\rceil$ and $B=b^{C_Dm^2}$, enlarging $C_D$ to be positive. Set $t_j=E+4$ for $j\in I$, add $A+E$ at $s$ and put zero elsewhere. Locally retain $t_j$ only when $d_{\tau j}>B$. Applying FBE76 to this submonomial cancels the factors of $B$ in its coefficient cost exactly. Thus
+$$
+ p_\tau\|J_\tau\|^2
+   \prod_{j\in I}\max(1,d_{\tau j}/B)^{2t_j}
+ \le M_\tau b^{C_0m^4}\max(1,G_\tau^{-1})^A .
+$$
+The number of minor factors counted with multiplicity is at most $a(E+4)+A+E$. Their total spectral displacement is at most $s$ times this number, which is $O(m^3+em^2)$ even for the full set of ends. All are in FBE76's range.
+
+On represented support $\prod_\tau G_\tau\ge1$ and $G_\tau\le d_{\tau s}^2$. Hence $\prod_\tau\max(1,G_\tau^{-1})^A\le\prod_\tau\max(1,d_{\tau s})^{2A}$. The exact height formula is $H=g^{-(2r+1)f}\prod_\tau(G_\tau\prod_{j\in I}d_{\tau j}^2)$. Its $e$th power costs at most $2E$ powers at every end and another $2E$ at $s$. Finally $w^2=\prod_{\tau,j\in I}(1+|\tau D_j|^2)^4$ costs at most eight powers at each end and the constant $2^{4af}\rho^{8f\sum_{j\in I}u(j)}$. Together these are covered by exactly $2t_j$ powers of $\max(1,d_{\tau j})$. Replacing each by $B\max(1,d_{\tau j}/B)$ costs $B^{2f\sum_jt_j}$. Since $\rho\le b$, $a\le s$, $u(j)\le s^2$ and $A=O(m^2)$, the resulting uniform bound for $w^2 H^e p\prod_\tau\|J_\tau\|^2$ is the asserted exponential times $\prod_\tau M_\tau$. The [fractional-ideal packing bound](SPECTRAL_CORANK_ONE_RECIPROCAL_SUM.md) gives $\sum_{\mathcal P_a}w^{-1}\le R_0$. Summing the pointwise inequality first over finite sets and then exhausting proves the claim. This proof uses the full terminal minor even when the penultimate one is zero.
+
+<!--
+% END FBE77
+-->
+
+## The signed positive-defect subtotal on an ordered pair
+
+<!--
+% BEGIN FBE78
+-->
+
+<span id="claim:FBE78"></span>Keep the original arithmetic mass tie and admissible mass normalization of the selected pair. Let $U_{\rm ng}^{(a)}$ consist of its nongeneric corank-one terms above the represented positive-Gram points with at most $a$ blocks. Keep every term in each chosen point fibre. With the real-place input of FBE76 and the local integral frame counts, its class-square sum satisfies
+$$
+ P(U_{\rm ng}^{(a)})\le
+ 2^{-(k+1)} b^{C f m^4(1+a)}\Delta_{u,v}
+ \qquad(1\le a\le s).
+$$
+Taking $a=s$ gives the full $2^{-(k+1)}b^{C m^5 f}$ bound for either ordering, including different word spaces. Taking $a$ fixed saves one power of $m$ in the exponent for these fibres.
+
+For the proof, write $s_i$ for the block lengths, $s_l$ for the last length and $h(\gamma)=\sum_i\binom{s_i}{2}$. The [signed fibre identity](SPECTRAL_SIGNED_CORANK_ONE_FIBRE.md) counts the squared original row weights by FBE75. The local cancellation of FBE71–72 and the two integral frame counts bound the positive-defect squared subtotal. The [fixed-class reciprocal estimate](SPECTRAL_CORANK_ONE_RECIPROCAL_SUM.md) applies Cauchy–Schwarz over its points and normal labels. It still holds for any subset of whole point fibres: apply the same inequality to that restricted sum before squaring. The [weighted mass comparison](SPECTRAL_WEIGHTED_CORANK_ONE_ENERGY.md) uses FBE74's definite complement for the generic reference mass. In the resulting point sum the required height power is $e=2+\max(2r(r+1),2m)+r(r+1)=O(m^2)$. The signed pin carries $g^{-2fh(\gamma)}$, and the lower bound on the flag minors contributes $g^{-2f[s(s-1)-(s_l-1)]}$. Since $h(\gamma)\ge s_l-1$, their product is at most $g^{-2fs(s-1)}$.
+
+Apply FBE77 with this $e$. The local section masses multiply to $C_N I_{\rm re}$, while the point factor carries $C_N^{-1}$, where $C_N$ is the product of the two unipotent covolumes. This cancels the same positive scalar for different words as well as equal words. The signed finite estimate gives $9\,2^{32} f^2 2^{-(k+1)}$ and the reference density factor is at most $\exp((5/2)f3^{-(k-m+1)})$. The two reciprocal estimates and the admissible mass normalization leave the factor
+$$
+ (2C_{1/2})^f(9^f+2)^{2s}2^{-fs}
+              g^{(2-2r)f}\rho^{fs(1-5r)} .
+$$
+Its last two exponents are nonpositive for $r\ge1$, and all remaining positive prefactors fit in $b^{Cfm^4}$. This proves the stated bound, also at zero section mass. On the original mixed-row threshold $8C'm^5 f\log b\le k$ with $C'$ above the constant for $a=s$, the full contribution is at most $\tfrac12 b^{-8}\Delta_{u,v}$. For the equal-word generic scalar subtotal, the scalar partner class fixes the same row and normal coordinates. The local product selects the zero-defect amplitudes. Their squared mass is bounded by $H^{2+\max(2r(r+1),2m)}n_{\rm gen}$ in the same measures, by the [local zero-defect count](SPECTRAL_COMPLEMENT_KERNEL_COUNTS.md). Applying the argument above without the positive-defect saving gives $P(U_{\rm sc}^{(a)})\le b^{C f m^4(1+a)}\Delta_{u,u}$. The different-word scalar term requires leading constant one, and a bound of this size alone cannot supply it. Brox's printed (PC1) is a sum over the generic equal-word row. Its local theorem (PA3) and the two-word norm comparison are the external results used here. [Formal ordered-pair assembly][sp-ng] · [Exact normalization and remaining scalar estimate](SPECTRAL_WEIGHTED_CORANK_ONE_ENERGY.md#the-nongeneric-signed-subtotal) · [Scope of the external pinned conclusion][sp-PC]
+
+<!--
+% END FBE78
+-->
+
+[sp-PA]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/archimedean-pointwise-assembly.tex#L9-L59
+[sp-res]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/archimedean-ap7-reserve.tex#L78-L118
+[sp-Pieri]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/global-norm-frontier-all-cell-pieri.tex#L216-L274
+[sp-selection]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/global-norm-frontier-all-cell-pieri.tex#L329-L380
+[sp-norm]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/flag-exact-norm-comparison.tex#L28-L70
+[sp-PC]: https://github.com/JoseBrox/GRH_distillation/blob/cb86f1ca250903bd5930a3d2116c74344691e883/paper/shared/archimedean-pinned-row-closure.tex#L14-L44
+[sp-all]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Formalism/SharpRestriction/CuspSpanNormBounds/BruhatCellsKronecker/StandardHypothesesOfScaleHyp.lean#L88-L101
+[sp-nc]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Formalism/SharpRestriction/CuspSpanNormBounds/BruhatCellsKronecker/StandardHypothesesOfScaleHyp.lean#L274-L285
+[sp-shift]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/BesselPointwiseBoundAtLargeGaps.lean#L18-L61
+[sp-step]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/LeadingMinorLineUnitAmplitudesLargeGaps.lean#L501-L548
+[sp-rot]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Formalism/SharpRestriction/CuspSpanNormBounds/RotatedWeightedBound.lean#L11-L31
+[sp-ng]: https://github.com/CocoSgt/riemann-hypothesis-lean/blob/7cbf7a0c32fca1badf05931879a37c3f8a2b03b4/src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/CorankOnePairsNonGenericRowBoundOfRemainingPremi.lean#L14-L28
+
+## The ordinary moment in the positive-Gram pair sums
+
+<!--
+% BEGIN FBE79
+-->
+
+<span id="claim:FBE79"></span>On the same selected real model with its formal-degree and critical-scale ties, FBE76 supplies the ordinary Hilbert–Schmidt estimate at every integer $0\le q\le C_{\rm pr}km^2$. Write $d=\dim W$, $v=\rho/2$, $t'=T_{\rm crit}(u',\tau)/T'$, and
+$$
+ Z=\left(\frac{\mathrm e\pi G}{g^m Tkv}\right)^k\frac{\|J\|_{\rm HS}^2}{d},
+ \qquad \sigma=\prod_{j=1}^s\max(1,d_j/B),
+ \quad B=b^{C_Hm^2}.
+$$
+For the [ordinary real loss](SPECTRAL_REAL_LOSS_PRODUCTS.md) $L_\tau(C)$, the conclusion is $Z\sigma^{2q/s}\le L_\tau(C)(t')^{-k}$. The constants $C,C_H$ precede the moment coefficient $C_{\rm pr}$. At zero dimension the orbital operator vanishes. In positive dimension choose $B$ as in FBE77 and take the $q$th power of the largest minor above $B$ in FBE76, or the zeroth moment if none exceeds it. The decay factor is at most $\sigma^{-2q/s}$. If the last block is a singleton the identity for $p_\tau/G^k$ contributes $G^{-1}$. If its length is $s_l\ge2$, it contributes $d_s^{2(s_l-2)}$. Each earlier block end $j_i$ contributes $d_{j_i}^{2(s_i+s_{i+1})}$ in both cases. Thus $G^k/p_\tau\le\max(1,G)\prod_{j\in I}\max(d_j,d_j^{-1})^{2s}$, which fits $L_\tau$ after the inverse-Gram loss from FBE76. Finally the [section integral and formal-degree calculation](SPECTRAL_ORDINARY_SQUARED_AMPLITUDE.md#the-section-mass-in-the-original-units) gives
+$$
+ (\mathrm e\pi/(g^m Tkv))^k (t')^k M_\tau/d
+ \le (\mathrm e/k)^k(k-1)!\,
+      \theta^2(\rho g)^{m(m-1)/2}/(2^s\rho^{(m-1)/2}).
+$$
+For the scale-one pin $\theta=1$. The first factor is at most $\mathrm e$, the remainder at most $b^{O(m^2)}$. This proves the asserted local bound with the original measures.
+
+For clarity, the two angular estimates used by the other pair sums require a second input on the cells with nonzero penultimate minor $D=d_r$. The [absolute two-flag integral](SPECTRAL_NONSINGULAR_ABSOLUTE_INTEGRAL.md) on the same row bounds $\|J\|_{\rm op}\sigma^{q/s}$ by $P_\tau(C)(C/(kv))^{rh}D^{-h}$, $h=k-r-2$, where $P_\tau$ is the operator loss. Its proof uses the flag-coordinate projections, lowest-type Bessel length moments and matched root measure. It integrates a negative Gram moment in dimension $k-2$ and then sums length shells. One may enlarge the common size cutoff $B$ before applying either inequality. With $x^2=G/(TT'D^2)$ and $0\le\delta\le1/4$ such that $r+2\le\delta k$, set
+$$
+ U=\min(1,T'x^2t'g^{-m}(C/k)^{2r(1-\delta)}),\qquad
+ R=(1+\sqrt{1+x^2})/x .
+$$
+If $D=0$, put $U=R=1$. Under the selected bounds $T'/T=O(1)$ and $T't'\ge g^mk^{3r}$ the [angular calculation](SPECTRAL_ANGULAR_FROM_ORDINARY_AMPLITUDE.md) now yields
+$$
+ Z\sigma^{2q/s}\le L_\tau P_\tau^2(t')^{-k}U^k,\qquad
+ Z\sigma^{2q/s}R^{2k}T^{-k}\le L_\tau P_\tau^2(C/k)^k .
+$$
+Indeed $\|J\|_{\rm HS}^2/d\le\|J\|_{\rm op}^2$, so $D^{-2h}=D^{-2k}D^{2r+4}$ in the second input. The extra power $D^{2r+4}$ fits $L_\tau$. Taking the minimum with the ordinary bound gives $U^k$. For $0<x<1$, the factor $x^{-2k}$ in $R^{2k}$ cancels the $x^{2k}$ from $G^k$, leaving $(1+\sqrt{1+x^2})^{2k}<6^k$. For $x\ge1$, $R^2\le 3+2\sqrt2<6$ and the ordinary bound suffices. At $D=0$ the ordinary estimate suffices for both, since $(Tt')^{-1}\le (T'/T)/(g^mk^{3r})$.
+
+These supply the real-place hypotheses of the [generic nonscalar corank-one sum](SPECTRAL_NONSCALAR_PAIR_PRODUCT.md) and the [pair sums at higher corank](SPECTRAL_HIGHER_CORANK_PAIR_SUM.md) at their actual moment orders. Retain the finite frame counts, arithmetic orbit-volume comparison, adjacent genus masses, and dimension window specified in those sums. Put $M=d_u^S d_{u'}^S/D^\star$. At corank one the nonzero integral normal entry gives $D_p\ge1$ and the two angular factors leave $D_p^{-k/2}$. The factor $[2\sqrt2\sqrt{T'/T}\,g^{1-m}(C/k)^{2r(1-\delta)}]^{kf}$ in the resulting absolute sum puts it below $M e^{-kf\log k}$ on the stipulated large-rank range. At corank at least two the two sums are bounded respectively by $M(2/g)^{kf}e^{O(kf)}k^{-kf}v^{(34-k)f}$ and $d_u^S e^{O(kf)}k^{-2kf}v^{(34-k)f}$. Since $v\ge1$, $k>34$ and $D^\star/d_{u'}^S\le e^{O(kf)}$ there, their sum together with the nonscalar corank-one bound is at most $M e^{-kf\log k/3}$ eventually. This estimate is for absolute pair sums on positive-Gram terms and retains the stated finite arithmetic hypotheses. The [selected Gram decomposition](SPECTRAL_FULL_GRAM_ON_MATCHED_FAMILIES.md) treats the scalar signed sum and the zero-Gram contribution separately.
+
+<!--
+% END FBE79
+-->
